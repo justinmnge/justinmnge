@@ -49,8 +49,6 @@ Let's connect and explore how we can collaborate.
  <img src="https://skillicons.dev/icons?i=discord"></a>&nbsp;
  <a href="https://www.notion.so/"><img src="https://github.com/user-attachments/assets/01e68830-cb9c-405a-a062-0630895fea27" width="48" height="48"></a>&nbsp;
  <a href="https://trello.com/"><img src="https://github.com/user-attachments/assets/d28b41f3-f9c6-4cb0-a5b2-379c5445ede0" width="48" height="48"></a>&nbsp;
- <img src="https://go-skill-icons.vercel.app/api/icons?i=excel"&theme=dark></a>&nbsp;
- <img src="https://go-skill-icons.vercel.app/api/icons?i=powerpoint"&theme=dark></a>&nbsp;
 </p>
 
 <h3 align="center">
